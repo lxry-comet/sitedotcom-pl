@@ -4,86 +4,62 @@ import css from './Services.module.css'
 const SERVICES = [
 	{
 		id: 'landing',
-		title: 'Landing Page',
-		description: 'Nowoczesna strona sprzedażowa zaprojektowana pod konwersję.',
+		title: 'Landing Page (Strona sprzedażowa)',
+		description: 'Szybka i nowoczesna strona internetowa zaprojektowana pod wysokie konwersje i pozyskiwanie klientów.',
 		bullets: [
-			'Jedna sekcja = jeden cel: kontakt, zapis lub zakup.',
-			'Copywriting i układ treści przygotowane pod Twoją ofertę.',
-			'Formularz, integracja z e-mailem i podstawowa analityka.',
-			'Optymalizacja szybkości i wersja mobilna w cenie.',
+			'Jedna sekcja = jeden cel: formularz kontaktowy, telefon lub szybki zapis.',
+			'Copywriting z nasyceniem słów kluczowych i przejrzysty układ UI/UX.',
+			'Integracja z formularzem e-mail, Google Analytics i WhatsApp/Telegram.',
+			'Optymalizacja prędkości ładowania (Google PageSpeed) i pełny RWD w cenie.',
 		],
 		meta: [
 			'3–7 dni', 
 			'1 strona', 
-			'A/B ready'
+			'Bezpośredni kontakt P2P'
 		],
 	},
 	{
 		id: 'strona-firmowa',
-		title: 'Strona firmowa',
-		description: 'Profesjonalna wizytówka dla Twojej firmy.',
+		title: 'Strona firmowa z SEO',
+		description: 'Profesjonalna wizytówka www budująca zaufanie i wysoką pozycję marki w wyszukiwarkach.',
 		bullets: [
-			'Od 4 do 10 podstron: oferta, o firmie, cennik, kontakt.',
-			// 'Panel do samodzielnej edycji treści i zdjęć.',
-			'Konfiguracja SEO, Mapy Google i danych firmy.',
-			'Certyfikat SSL, domena i hosting — konfiguruję za Ciebie.',
+			'Od 4 do 10 podstron: oferta, o firmie, cennik usługi, kontakt z mapą.',
+			'Kompletna konfiguracja pod SEO, wizytówkę Google Profil Firmy i social media.',
+			'Bezpłatna wycena, instalacja certyfikatu SSL, konfiguracja domeny i hostingu.',
+			'Brak ukrytych kosztów oraz gwarancja własności (brak opłat abonamentowych).',
 		],
 		meta: [
 			'5–10 dni', 
-			// 'CMS', 
-			'SEO'
+			'Pełne SEO', 
+			'Certyfikat SSL'
 		],
 	},
-	// {
-	// 	id: 'sklep',
-	// 	title: 'Sklep internetowy',
-	// 	description: 'Nowoczesny sklep online z panelem administracyjnym.',
-	// 	bullets: [
-	// 		'Katalog produktów, warianty, magazyn i kody rabatowe.',
-	// 		'Płatności online: Przelewy24, BLIK, Stripe.',
-	// 		'Integracja z kurierami i automatyczne statusy zamówień.',
-	// 		'Panel sprzedaży z raportami i eksportem faktur.',
-	// 	],
-	// 	meta: ['2–4 tyg.', 'Płatności', 'Panel'],
-	// },
-	// {
-	// 	id: 'react-app',
-	// 	title: 'Aplikacje React',
-	// 	description: 'Interaktywne aplikacje dla biznesu.',
-	// 	bullets: [
-	// 		'Dashboardy, kalkulatory, systemy rezerwacji i CRM.',
-	// 		'Logowanie, role użytkowników i bezpieczne API.',
-	// 		'Dane na żywo, wykresy i eksport do Excela/PDF.',
-	// 		'Kod komponentowy — łatwo dodać nowe funkcje później.',
-	// 	],
-	// 	meta: ['od 2 tyg.', 'React', 'API'],
-	// },
-	// {
-	// 	id: 'telegram-bot',
-	// 	title: 'Telegram Bot',
-	// 	description: 'Automatyzacja procesów oraz obsługi klientów.',
-	// 	bullets: [
-	// 		'Automatyczne odpowiedzi i menu obsługi klienta 24/7.',
-	// 		'Powiadomienia o zamówieniach i formularzach na czacie.',
-	// 		'Zbieranie zgłoszeń, zapisów i rezerwacji bez strony www.',
-	// 		'Panel administratora i statystyki rozmów.',
-	// 	],
-	// 	meta: ['3–7 dni', 'Node.js', '24/7'],
-	// },
+	{
+		id: 'sklep',
+		title: 'Sklep internetowy (E-commerce)',
+		description: 'Nowoczesny i szybki sklep online dopasowany do Twojego budżetu.',
+		bullets: [
+			'Przejrzysty katalog produktów, koszyk zamówień i warianty zakupowe.',
+			'Integracja szybkich płatności online: BLIK, Przelewy24, Stripe.',
+			'Wygodna obsługa na smartfonach oraz intuicyjny panel zarządzania.',
+			'Przekazanie praw autorskich i przeszkolenie z obsługi sklepu.',
+		],
+		meta: ['2–4 tyg.', 'BLIK / Płatności', 'Sklep online'],
+	},
 	{
 		id: 'modernizacja',
-		title: 'Modernizacja stron',
-		description: 'Odświeżenie wyglądu, optymalizacja i nowe funkcje.',
+		title: 'Modernizacja i optymalizacja stron',
+		description: 'Odświeżenie wyglądu, przyspieszenie kodu oraz optymalizacja SEO istniejącej witryny.',
 		bullets: [
-			'Audyt szybkości, SEO i wersji mobilnej z listą poprawek.',
-			'Nowy design bez utraty pozycji w Google.',
-			'Przyspieszenie ładowania: obrazy, kod, cache.',
-			'Dodanie brakujących funkcji: blog, formularze, płatności.',
+			'Bezpłatny audyt szybkości ładowania, responsywności i pozycji SEO.',
+			'Nowy design UI/UX bez utraty wypracowanych pozycji w wyszukiwarce Google.',
+			'Przyspieszenie działania strony: optymalizacja grafik, cache i kodu JS/CSS.',
+			'Dodanie nowych modułów: blog firmowy, formularze, integracje API.',
 		],
 		meta: [
 			'2–5 dni', 
-			'Audyt', 
-			'Bez utraty SEO'
+			'Audyt SEO', 
+			'Bez utraty pozycji'
 		],
 	},
 ]
@@ -96,13 +72,13 @@ export class Services extends Component {
 					<div className={css.servicesContainer}>
 						<div className={css.servicesTitle}>
 							<span className={css.servicesTag}>{'< services />'}</span>
-							<h2>Co mogę tobie zaproponować?</h2>
-							<p>Najedź kursorem na okienko, aby zobaczyć szczegóły.</p>
+							<h2>Kompletne usługi tworzenia i projektowania stron www</h2>
+							<p>Niezależny wykonawca — zamów darmową wycenę bez pośredników agencji.</p>
 						</div>
 
 						<div className={css.servicesCard}>
 							{SERVICES.map((service) => (
-								<div className={css.servicesList} tabIndex={0} key={service.id}>
+								<article className={css.servicesList} tabIndex={0} key={service.id}>
 									<h3>{service.title}</h3>
 									<p>{service.description}</p>
 									<div className={css.servicesMore}>
@@ -121,7 +97,7 @@ export class Services extends Component {
 											</div>
 										</div>
 									</div>
-								</div>
+								</article>
 							))}
 						</div>
 					</div>

@@ -27,21 +27,10 @@ header{
 	gap: 12px;
 }
 .headerLogoItem {
-	font-family: 'IBM Plex Mono', monospace;
-	font-size: 17px;
-	border-radius: 12px;
-	font-weight: 500;
 	width: 44px;
 	height: 44px;
 	flex-shrink: 0;
-
-	display: flex;
-	align-items: center;
-	justify-content: center;
-
-	white-space: nowrap;
-	color: white;
-	background: var(--grad);
+	object-fit: contain;
 }
 .headerLogoSDC{
 	font-family: 'Space Grotesk',sans-serif;
@@ -117,12 +106,37 @@ header{
 	font-family: 'Space Grotesk',sans-serif;
 	text-decoration: none;
 }
-.headerUserAcc:hover{
+.headerHomeButton{
+	display: inline-block;
+	padding: 13px 26px;
+	border-radius: 12px;
+	border: 1px solid var(--line);
+	font-weight: 600;
+	font-size: 14.5px;
+	transition: .3s;
+	background: var(--surface);
+	color: var(--ink);
+	font-family: 'Space Grotesk',sans-serif;
+	text-decoration: none;
+}
+.headerUserAcc,.headerHomeButton:hover{
 	border-color: var(--indigo);
 }
 
 @media(max-width: 1000px){
 	.headerNavElements{
 		display: none;
+	}
+}
+
+@media(max-width: 600px){
+	.headerUserLog{
+		display: none;
+	}
+}
+
+@media(max-width: 360px){
+	.headerLogoSDC{
+		font-size: 20px;
 	}
 }

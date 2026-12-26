@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sitedotcom.pl/sitemap.xml

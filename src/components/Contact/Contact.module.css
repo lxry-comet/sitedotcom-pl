@@ -161,7 +161,23 @@ padding: 13px 26px;
 	font-size: 14.5px;
 	cursor: default;
 }
-
+.formConsent {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: 13px;
+  line-height: 1.5;
+  opacity: 0.85;
+  cursor: pointer;
+}
+.formConsent input {
+  width: auto;
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+.formConsent a {
+  text-decoration: underline;
+}
 @media(max-width: 1000px){
 	.contactWrapper{
 		grid-template-columns: 1fr;

@@ -10,9 +10,13 @@ import { Results } from '@/components/Results/Results.jsx'
 import { Faq } from '@/components/Faq/Faq.jsx'
 import { Contact } from '@/components/Contact/Contact.jsx'
 import { Footer } from '@/components/Footer/Footer.jsx'
+import PrivacyPolicy from '@/components/PrivacyPolicy/PrivacyPolicy.jsx'
 
 export class App extends Component {
 	render() {
+		if (window.location.pathname.replace(/\/+$/, '') === '/policy-privacy') {
+  		return <PrivacyPolicy />
+		}
 		return (
 			<>
 				<Header />

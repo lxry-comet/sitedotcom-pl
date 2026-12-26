@@ -67,10 +67,9 @@ export class Hero extends Component {
 						<div className={css.heroAside}>
 							<span className={css.heroTag}>{'< hero />'}</span>
 							<h1 className={css.heroTitle}>
-								Chcesz mieć własną stronę?
+								Profesjonalne tworzenie stron internetowych
 								<br />
-								To dobry moment, żeby
-								<span className={css.headerTitleGrad}>{' '}zacząć.</span>
+								<span style={{ fontSize: '0.6em', fontWeight: 'normal' }}>Szybkie i responsywne projekty dla firm.</span>
 							</h1>
 							<p className={css.heroTiteDescription}>
 								Projektuję i tworzę szybkie, responsywne strony internetowe oraz sklepy online. Każdy projekt dopasowuję indywidualnie do potrzeb i budżetu klienta.

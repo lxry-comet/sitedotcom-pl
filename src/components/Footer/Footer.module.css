@@ -22,16 +22,8 @@ footer{
 .footerLogoItem{
 	width: 44px;
 	height: 44px;
-	border-radius: 12px;
 	flex-shrink: 0;
-	background: var(--grad);
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	color: white;
-	font-family: 'IBM Plex Mono',monospace;
-	font-weight: 500;
-	font-size: 17px;
+	object-fit: contain;
 }
 .footerLogoSDC{
 	font-family: 'Space Grotesk',sans-serif;

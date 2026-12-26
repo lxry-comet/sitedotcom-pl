@@ -29,7 +29,11 @@ export class Footer extends Component {
 					<div className={css.footerContainer}>
 						<div className={css.footerAbout}>
 							<div className={css.footerLogo}>
-								<div className={css.footerLogoItem}>{'</>'}</div>
+								<img
+									className={css.footerLogoItem}
+									src={`${import.meta.env.BASE_URL}sdc-logo.png`}
+									alt="SiteDotCom logo"
+								/>
 								<span className={css.footerLogoSDC}>SiteDotCom
 									<span className={css.footerLogoDot}>.pl</span>
 								</span>
